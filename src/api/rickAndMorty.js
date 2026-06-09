@@ -11,5 +11,5 @@ export  async function getCharacters() {
  
     const data = await response.json()
    
-    return data.itens
+    return data.items
 }
